@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="weather.css">
+    <title>Weather Checker</title>
+</head>
+<body>
+    <h2>Weather Page</h2>
+
+    <div class="weather" id="weather-widget">
+        <div class="title">Local Weather</div>
+        <p class="sub-title">Check real-time weather conditions in your location</p>
+        <button class="action-bt" id="get-weather">📍 Get My Weather</button>
+    </div>
+
+    
+    <div class="weather-card">
+        <input type="text" id="city-input" placeholder="Enter City name (e.g, Lagos)">
+        <button id="search-btn">search</button>
+
+        <div class="weather-result"> 
+    <h2 id="city-name">--</h2>
+    <p id="temperature">-- °C</p>
+    <p id="description">--</p>
+</div>
+    </div>
+
+
+
+    <script src="weather.js"></script>
+</body>
+</html>
